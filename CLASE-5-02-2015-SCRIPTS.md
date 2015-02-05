@@ -1,6 +1,6 @@
 Crear un script que cuando lo ejecutemos:  
 1.- nos cree un archivo que se llame saluda.sh  
-2.- que lo haga ejecutable
+2.- que lo haga ejecutable  
 3.- que añada #!/bin/bash  
 4.- abrirlo con nano  
 
