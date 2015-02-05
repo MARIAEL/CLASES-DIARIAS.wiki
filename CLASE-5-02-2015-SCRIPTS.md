@@ -6,4 +6,4 @@ Crear un script que cuando lo ejecutemos:
 
 ![](http://grabilla.com/05205-7611166a-8bba-4039-b91f-2df2423d6985.png)
 
-Podemos abreviar pasos poniendo echo 
+Podemos abreviar pasos poniendo echo "#!/bin/bash" > $1.sh 
