@@ -10,3 +10,4 @@ Sublime Text es un editor de texto y editor de código fuente está escrito en C
 
 Se distribuye de forma gratuita, sin embargo no es software libre o de código abierto,3 se puede obtener una licencia para su uso ilimitado, pero el no disponer de ésta no genera ninguna limitación más allá de una alerta cada cierto tiempo.  
 
+![](http://grabilla.com/05209-4fbcf84c-4aa4-4e6e-ac55-f47daf372298.png)
