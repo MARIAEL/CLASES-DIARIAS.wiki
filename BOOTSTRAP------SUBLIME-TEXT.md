@@ -6,5 +6,7 @@ Bootstrap, es un framework originalmente creado por Twitter, que permite crear i
 
 # SUBLIME TEXT  
 
+Sublime Text es un editor de texto y editor de código fuente está escrito en C++ y Python para los plugins.1   Desarrollado originalmente como una extensión de Vim, con el tiempo fue creando una identidad propia, por esto aún conserva un modo de edición tipo vi llamado Vintage mode.2  
 
+Se distribuye de forma gratuita, sin embargo no es software libre o de código abierto,3 se puede obtener una licencia para su uso ilimitado, pero el no disponer de ésta no genera ninguna limitación más allá de una alerta cada cierto tiempo.  
 
