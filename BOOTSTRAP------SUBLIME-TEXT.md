@@ -20,3 +20,11 @@ Para que se pueda adaptar a cualquier dispositivo (móbil, tablet, monitor 17", 
 17" **md** > o = que 992 px  
 tablet **sm** > o = que 768 px  
 móbil **sx** < 768 px   
+
+Para que nos quede una pantalla así:  
+
+![](http://grabilla.com/0520a-ff102251-e0e5-45ea-83a8-28d3649ad305.png)
+
+Tendríamos que gestionarlo de este modo en sublime text:  
+
+![](http://grabilla.com/0520a-26db3936-23b4-467e-8bf5-b9e8263580fd.html)
