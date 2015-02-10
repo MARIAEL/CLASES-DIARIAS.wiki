@@ -19,4 +19,4 @@ Para que se pueda adaptar a cualquier dispositivo (móbil, tablet, monitor 17", 
 19" **lg** > o = que 1200 px  
 17" **md** > o = que 992 px  
 tablet **sm** > o = que 768 px  
- 
+móbil **sx** < 768 px   
