@@ -27,4 +27,4 @@ Para que nos quede una pantalla así:
 
 Tendríamos que gestionarlo de este modo en sublime text:  
 
-![](http://grabilla.com/0520a-26db3936-23b4-467e-8bf5-b9e8263580fd.html)
+![](http://grabilla.com/0520a-f981103e-2c2f-4321-9b89-5307ea6bea5b.png)
