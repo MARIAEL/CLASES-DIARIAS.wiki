@@ -16,6 +16,7 @@ Para que se pueda adaptar a cualquier dispositivo (móbil, tablet, monitor 17", 
 
 ![](http://grabilla.com/0520a-a3ee6a65-a64a-4155-85d7-e6c917080230.png)  
 
-19" lg > o = que 1200 px  
-17" md > o = que 992 px  
-tablet sm 
+19" **lg** > o = que 1200 px  
+17" **md** > o = que 992 px  
+tablet **sm** > o = que 768 px  
+ 
