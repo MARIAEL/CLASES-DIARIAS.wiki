@@ -14,4 +14,4 @@ Se distribuye de forma gratuita, sin embargo no es software libre o de código a
 
 Para que se pueda adaptar a cualquier dispositivo (móbil, tablet, monitor 17", monitor 19"):  
 
-![](http://grabilla.com/0520a-ccaf26c6-9be3-429a-adc6-3752738383d1.png)
+![](http://grabilla.com/0520a-a3ee6a65-a64a-4155-85d7-e6c917080230.png)
